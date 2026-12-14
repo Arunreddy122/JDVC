@@ -1,0 +1,16 @@
+# JDVC Dependencies
+SpeechRecognition
+pyttsx3
+PyAudio
+pywhatkit
+openai
+streamlit
+PyAutoGUI
+google-generativeai
+python-dotenv
+PyPDF2
+psutil
+beautifulsoup4
+requests
+opencv-python
+Pillow
