@@ -48,7 +48,7 @@ JDVC/
 ├── .env.example                   # Environment variable template
 ├── requirements.txt               # Python dependencies
 ├── SETUP.md                       # Detailed Windows environment setup guide
-└── MCA_Project_Documentation.md   # Full academic project documentation
+└── DOCUMENTATION.md               # Full project documentation and architecture report
 ```
 
 ---
@@ -101,4 +101,4 @@ Choose **1** for hands-free Wake Word Voice Mode, or **2** to launch the Streaml
 ## Documentation
 
 - [SETUP.md](SETUP.md) — Step-by-step installation & API key configuration guide
-- [MCA_Project_Documentation.md](MCA_Project_Documentation.md) — Complete project report and architectural overview
+- [DOCUMENTATION.md](DOCUMENTATION.md) — Complete project report and architectural overview
